@@ -12,15 +12,15 @@
 
 :root {
     /* Light Mode Colors */
-    --primary: #6c9270;
-    --secondary: #789890;
-    --accent: #60fab7;
-    --text-primary: #2a423e;
-    --text-secondary: #748582;
-    --bg-primary: #ffffff;
-    --bg-secondary: #f9fafb;
-    --bg-tertiary: #f3f4f6;
-    --card-bg: #ffffff;
+    --primary: #314b3b;
+    --secondary: #345b50;
+    --accent: #518b72;
+    --text-primary: #24403c;
+    --text-secondary: #4e8077;
+    --bg-primary: #f1f2f2;
+    --bg-secondary: #e7fff7;
+    --bg-tertiary: #afc6bf;
+    --card-bg: #b0d7ce;
     --shadow-sm: 0 2px 8px rgba(37, 99, 235, 0.1);
     --shadow-md: 0 4px 16px rgba(37, 99, 235, 0.15);
     --shadow-lg: 0 8px 32px rgba(37, 99, 235, 0.2);
@@ -31,7 +31,7 @@
 [data-theme="dark"] {
     --primary: #703bf6;
     --secondary: #6f60fa;
-    --accent: #2563eb;
+    --accent: #5625eb;
     --text-primary: #f9fafb;
     --text-secondary: #d1d5db;
     --bg-primary: #0f172a;
@@ -42,7 +42,7 @@
     --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
     --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
     --glow: rgba(158, 116, 255, 0.4);
-    --gradient: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    --gradient: linear-gradient(135deg, #7d3bf6 0%, #a060fa 100%);
 }
 
 html {
@@ -161,7 +161,7 @@ body {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(235, 239, 238, 0.95);
     backdrop-filter: blur(10px);
     z-index: 1000;
     box-shadow: var(--shadow-sm);
@@ -773,7 +773,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(37, 99, 235, 0.9);
+    background: rgba(98, 38, 188, 0.9);
     display: flex;
     align-items: center;
     justify-content: center;
