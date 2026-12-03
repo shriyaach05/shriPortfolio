@@ -16,7 +16,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <a href="#" className="logo">
-        shriya.dev
+        s   h   r   i   y   a
       </a>
       <ul className="nav-links">
         {links.map((link) => (
