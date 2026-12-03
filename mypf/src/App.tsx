@@ -1,9 +1,14 @@
+import Navbar from "./components/Navbar";
+
 function App() {
   return (
-    <main>
-      <h1>Shriya Acharya</h1>
-      <p>Full Stack Developer</p>
-    </main>
+    <>
+      <Navbar />
+      <main>
+        <h1>Shriya Acharya</h1>
+        <p>Full Stack Developer</p>
+      </main>
+    </>
   );
 }
 
