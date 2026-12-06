@@ -19,3 +19,11 @@ export interface SkillCategoryProps {
   category: string;
   skills: string[];
 }
+
+export interface Project {
+  title: string;
+  description: string;
+  tech: string[];
+  githubUrl: string;
+  liveUrl?: string;
+}
