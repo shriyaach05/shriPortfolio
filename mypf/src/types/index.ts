@@ -27,3 +27,9 @@ export interface Project {
   githubUrl: string;
   liveUrl?: string;
 }
+
+export interface ContactFormData {
+  name: string;
+  email: string;
+  message: string;
+}
