@@ -9,3 +9,13 @@ export interface AboutData {
   paragraphs: string[];
   highlights: { label: string; value: string }[];
 }
+
+export interface SkillCategoryData {
+  category: string;
+  skills: string[];
+}
+
+export interface SkillCategoryProps {
+  category: string;
+  skills: string[];
+}
